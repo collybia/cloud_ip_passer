@@ -1,4 +1,4 @@
-# cloud_ip_passer
+# white-list-ip-script
 Пассер для выбивания подсетей на российских хостингах
 # 🌙 COLLYBIA v2.0 — Cloud IP Hunter
 
